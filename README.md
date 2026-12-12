@@ -13,7 +13,7 @@ Turning curiosity into code, exploring AI, and reaching for the stars. <br>
   />
   <img
     height="180"
-    src="https://github-readme-stats.shion.dev/api/top-langs/?username=naymiwa&theme=dark&hide_border=true&layout=compact&langs_count=8"
+    src="https://github-readme-stats.shion.dev/api/top-langs/?username=naymiwa&theme=dark&hide_border=true&layout=compact&langs_count=8&hide=html,css&size_weight=0.5&count_weight=0.5"
     alt="Most Used Languages"
   />
 </p>
