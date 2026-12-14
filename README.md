@@ -7,10 +7,10 @@ Turning curiosity into code, exploring AI, and reaching for the stars. <br>
 # GitHub Stats:
 <p align="center">
   <img
-    height="180"
-    src="https://github-readme-stats.shion.dev/api?username=naymiwa&theme=dark&hide_border=true&include_all_commits=true&count_private=true"
-    alt="Nayla Argia's GitHub Stats"
-  />
+  height="180"
+  src="https://github-readme-stats.shion.dev/api?username=naymiwa&theme=dark&hide_border=true&show_icons=true"
+  alt="Nayla Argia's GitHub Stats"
+/>
   <img
     height="180"
     src="https://github-readme-stats.shion.dev/api/top-langs/?username=naymiwa&theme=dark&hide_border=true&layout=compact&langs_count=8&hide=html,css&size_weight=0.5&count_weight=0.5"
